@@ -1,6 +1,6 @@
 Some years ago I was working at a large company and part of my role as a development team lead was to manage the projects on which we were working, using Gantt chart tools like Microsoft Project. An issue soon became apparent. Other people were dependent on my project, and I was dependent on other projects, in order to complete any particular release.  This was not really handled by existing project management software.
 
-What I envisaged was a system in which a project can include sub-projects (which may already exist, or be created as needed). These sub-projects can be delegated to other people to manage (eg the lead of another team). The details of a sub project can be hidden from the projects in which it is concluded, with just a rolled-up progress being visible.
+What I envisaged was a system in which a project can include sub-projects (which may already exist, or be created as needed). These sub-projects can be delegated to other people to manage (eg the lead of another team). The details of a sub project can be hidden from the projects in which it is included, with just rolled-up progress being visible.
 
 People are collected into teams; teams and/or individuals can be assigned to a project.  A person can be assigned to multiple projects in which case their work can be apportioned to each project, causing lower priority projects to be extended or even paused.  Thus holidays can be entered as another project and time off given 100% of the person's time, pausing all other work until they return.
 
